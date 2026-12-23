@@ -1,0 +1,3 @@
+interface:
+  display_name: "精细文生图提示词"
+  short_description: "从简短想法设计全画幅细节，查证目标模型规则并输出可复制的提示词"
